@@ -9,3 +9,6 @@
 
 ### [如何获取数据](https://github.com/wululu566/BigQuant/wiki/%E5%A6%82%E4%BD%95%E8%8E%B7%E5%8F%96%E6%95%B0%E6%8D%AE)
 ### [如何交易](https://github.com/wululu566/BigQuant/wiki/%E5%A6%82%E4%BD%95%E4%BA%A4%E6%98%93)
+
+## BigQuant重要链接
+https://community.bigquant.com/t/BigQuant-AI%E7%AD%96%E7%95%A5%E8%AF%A6%E8%A7%A3/1059
