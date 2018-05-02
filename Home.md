@@ -11,4 +11,5 @@
 ### [如何交易](https://github.com/wululu566/BigQuant/wiki/%E5%A6%82%E4%BD%95%E4%BA%A4%E6%98%93)
 
 ## BigQuant重要链接
+### BigQuant-AI策略详解
 https://community.bigquant.com/t/BigQuant-AI%E7%AD%96%E7%95%A5%E8%AF%A6%E8%A7%A3/1059
