@@ -16,3 +16,6 @@
 ## BigQuant重要链接
 ### BigQuant-AI策略详解
 https://community.bigquant.com/t/BigQuant-AI%E7%AD%96%E7%95%A5%E8%AF%A6%E8%A7%A3/1059
+
+### 编写策略常用代码集锦
+https://community.bigquant.com/t/%E7%BC%96%E5%86%99%E7%AD%96%E7%95%A5%E5%B8%B8%E7%94%A8%E4%BB%A3%E7%A0%81%E9%9B%86%E9%94%A6/2401
