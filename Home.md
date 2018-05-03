@@ -19,3 +19,6 @@ https://community.bigquant.com/t/BigQuant-AI%E7%AD%96%E7%95%A5%E8%AF%A6%E8%A7%A3
 
 ### 编写策略常用代码集锦
 https://community.bigquant.com/t/%E7%BC%96%E5%86%99%E7%AD%96%E7%95%A5%E5%B8%B8%E7%94%A8%E4%BB%A3%E7%A0%81%E9%9B%86%E9%94%A6/2401
+
+### 策略技巧分享之参数调节
+https://community.bigquant.com/t/BigQuant%E7%AD%96%E7%95%A5%E6%8A%80%E5%B7%A7%E5%88%86%E4%BA%AB%E4%B9%8B%E5%8F%82%E6%95%B0%E8%B0%83%E8%8A%82/7564
